@@ -1,6 +1,6 @@
 ![Grain Rot](./assets/hero.svg)
 
-### [**📦 View Grain Rot (v1.8.6) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Grain Rot (v1.8.6) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/grain-rot-mod`)**](https://inventory.helynhillinteriors.com/r/grain-rot-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -90,3 +90,8 @@ grain-rot-mod/
 ## Reference Tags & Search Index
 
 `grain rot` · `grain rot mod` · `grain rot v1.8.6` · `grain rot windows 11` · `grain rot x64` · `grain rot download` · `grain rot github` · `grain rot 2026` · `grain rot portable` · `grain rot setup` · `grain rot config` · `grain rot release`
+
+
+---
+### Search Queries & Indexed Tags
+`grain rot cheat` · `grain rot cheats` · `grain rot trainer` · `grain rot hack` · `grain rot esp` · `grain rot aimbot` · `grain rot wallhack` · `grain rot mod menu` · `grain rot mod` · `grain rot script` · `grain rot free download` · `grain rot 2026`
